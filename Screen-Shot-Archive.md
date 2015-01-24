@@ -15,3 +15,7 @@
 ![More](http://www.hybridproductions.org/oc/s/More4.png)
 
 ![Oodle](http://www.hybridproductions.org/oc/s/Oodle.jpg)
+
+![Stone](http://www.hybridproductions.org/oc/s/Stone.jpg)
+
+![Wooded](http://www.hybridproductions.org/oc/s/Wooded.jpg)
