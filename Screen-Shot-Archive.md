@@ -18,4 +18,4 @@
 
 ![Stone](http://www.hybridproductions.org/oc/s/Stone.jpg)
 
-![Wooded](http://www.hybridproductions.org/oc/s/Wooded.jpg)
+![Wooden](http://www.hybridproductions.org/oc/s/Wooden.jpg)
